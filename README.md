@@ -191,6 +191,19 @@ Postman and Open Collection request collections.
 - [Unkey analytics permissions API](https://apis.io/collections/unkey/postman-unkey-permissions-api/)
 - [Unkey analytics ratelimit API](https://apis.io/collections/unkey/postman-unkey-ratelimit-api/)
 
+#### Overlays (8)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Unkey Analytics Api Phrasing Overlay](https://apis.io/overlays/unkey/unkey-analytics-api-phrasing-overlay/)
+- [Unkey Apis Api Phrasing Overlay](https://apis.io/overlays/unkey/unkey-apis-api-phrasing-overlay/)
+- [Unkey Deploy Api Phrasing Overlay](https://apis.io/overlays/unkey/unkey-deploy-api-phrasing-overlay/)
+- [Unkey Identities Api Phrasing Overlay](https://apis.io/overlays/unkey/unkey-identities-api-phrasing-overlay/)
+- [Unkey Keys Api Phrasing Overlay](https://apis.io/overlays/unkey/unkey-keys-api-phrasing-overlay/)
+- [Unkey Liveness Api Phrasing Overlay](https://apis.io/overlays/unkey/unkey-liveness-api-phrasing-overlay/)
+- [Unkey Permissions Api Phrasing Overlay](https://apis.io/overlays/unkey/unkey-permissions-api-phrasing-overlay/)
+- [Unkey Rate Limit Api Phrasing Overlay](https://apis.io/overlays/unkey/unkey-rate-limit-api-phrasing-overlay/)
+
 #### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
@@ -198,18 +211,21 @@ Spectral rulesets for the provider's contracts.
 - [Unkey — jsonschema rules](https://apis.io/rules/unkey/unkey-jsonschema-spectral-rules/)
 - [Unkey API Rules](https://apis.io/rules/unkey/unkey-rules/)
 
-#### Security (2)
+#### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [Unkey Authentication](https://apis.io/security/unkey/unkey-authentication/)
 - [Unkey Domain Security](https://apis.io/security/unkey/unkey-domain-security/)
+- [Unkey Trust Center](https://apis.io/security/unkey/unkey-trust-center/)
+- [Unkey Vulnerability Disclosure](https://apis.io/security/unkey/unkey-vulnerability-disclosure/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
 - [Unkey Plans Pricing](https://apis.io/plans/unkey/unkey-plans-pricing/)
+- [Unkey Price Estimates](https://apis.io/plans/unkey/unkey-price-estimates/)
 
 #### Rate limits (1)
 
@@ -229,25 +245,32 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.unkey.com)
 - [Documentation](https://www.unkey.com/docs)
+- [Getting started](https://www.unkey.com/docs/compute/get-started/deploy-an-image)
 - [Pricing](https://www.unkey.com/pricing)
+- [Sign up](https://login.unkey.com/sign-up?state=Fe26.2%2A1%2A8cc3fe3e499bda2979166833623de74eb9a0d7aa0f03efbef47e3711b6683461%2AHSTfQlqQv-pyc5rXZTT4xw%2Ayu7YsG6zaGv8kLvPWWD-ZCM8GcdK1IULrrb1S3T0VwDTaaneu-4pof2IKgGiz0jrfevohSbP4nsw4wPa_6GaixVAXtAvMNSug-yV0SzLl_r9wbgiqaCMsqMV4c4r7K2bp5zW-KoGwGPNsSkgCLV5KSkrv6JovMqc8pt8caWKiNsMveDdYLIEs2fZoREu0Z6t%2A1797029006208%2A47ee6bc5edb0c06c4fa7e25a47126703a2fd64f0d766ebcb42a9a7b0a87c815d%2A2eiXyTLfKBQL6I_fbnW_qzpFUJcHrDlV_-Khmi2gUnY~2&redirect_uri=https%3A%2F%2Fapp.unkey.com%2Fauth%2Fsso-callback&authorization_session_id=01M9KKTS1VQJK0X04P52BV0EF8)
 - [Changelog](https://www.unkey.com/changelog)
 - [Blog](https://www.unkey.com/blog)
+- [Security](https://www.unkey.com/security)
+- [Compliance](https://www.unkey.com/security)
+- [Terms of service](https://www.unkey.com/policies/terms)
+- [Privacy policy](https://www.unkey.com/policies/privacy)
 - [GitHub](https://github.com/unkeyed)
+- [Status](https://status.unkey.com)
 
 ## API Evangelist rating
 
-**Kin Score 40.7** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 47.2** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 65.5 |
+| Discoverability | 73.2 |
+| Contract quality | 74.8 |
 | Contract governance | 27.3 |
-| Operational transparency | 26.3 |
+| Operational transparency | 26.2 |
 | Developer ergonomics | 25.0 |
-| Access clarity | 18.4 |
+| Access clarity | 40.4 |
 
-**Agent readiness 27.7** — agent-aware
+**Agent readiness 30.1** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -258,7 +281,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | verified |
-| OpenAPI Examples | partial |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -272,8 +295,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 10.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/unkey/](https://apis.io/providers/unkey/).
 
