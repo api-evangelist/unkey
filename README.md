@@ -72,7 +72,7 @@ Unkey is the developer platform for modern APIs, providing globally distributed 
 
 Everything profiled for Unkey is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/unkey/](https://apis.io/providers/unkey/)** — or go straight to one of the APIs or properties below.
 
-### APIs (8)
+### APIs (23)
 
 - [Unkey Analytics API](https://apis.io/apis/unkey/unkey-analytics-api/) — Analytics query operations
 - [Unkey Deploy API](https://apis.io/apis/unkey/unkey-deploy-api/) — Deployment operations
@@ -81,6 +81,21 @@ Everything profiled for Unkey is published on APIs.io rather than in this reposi
 - [Unkey Liveness API](https://apis.io/apis/unkey/unkey-liveness-api/) — Health check operations
 - [Unkey Permissions API](https://apis.io/apis/unkey/unkey-permissions-api/) — Permission and role management operations
 - [Unkey APIS API](https://apis.io/apis/unkey/unkey-apis-api/) — API management operations
+- [Unkey Apps API](https://apis.io/apis/unkey/unkey-apps-api/) — App management operations
+- [Unkey Cli API](https://apis.io/apis/unkey/unkey-cli-api/) — CLI device login
+- [Unkey Connections API](https://apis.io/apis/unkey/unkey-connections-api/) — Operations on the connections of an environment to a resource
+- [Unkey Databases API](https://apis.io/apis/unkey/unkey-databases-api/) — Database operations
+- [Unkey Deployments API](https://apis.io/apis/unkey/unkey-deployments-api/) — Deployment operations
+- [Unkey Domains API](https://apis.io/apis/unkey/unkey-domains-api/) — Custom domain operations
+- [Unkey Environments API](https://apis.io/apis/unkey/unkey-environments-api/) — Environment management operations
+- [Unkey Gateway API](https://apis.io/apis/unkey/unkey-gateway-api/) — Gateway policy operations
+- [Unkey GitHub API](https://apis.io/apis/unkey/unkey-github-api/) — GitHub App installation operations
+- [Unkey Integrations API](https://apis.io/apis/unkey/unkey-integrations-api/) — Operations on the third-party accounts connected to a workspace, such as PlanetScale
+- [Unkey Logs API](https://apis.io/apis/unkey/unkey-logs-api/) — Log listing operations
+- [Unkey Portal API](https://apis.io/apis/unkey/unkey-portal-api/) — Customer Portal session management
+- [Unkey Projects API](https://apis.io/apis/unkey/unkey-projects-api/) — The projects API from Unkey, for projects.
+- [Unkey Root Keys API](https://apis.io/apis/unkey/unkey-rootkeys-api/) — The rootKeys API from Unkey, for rootkeys.
+- [Unkey Workspace API](https://apis.io/apis/unkey/unkey-workspace-api/) — Workspace limits and usage operations
 - [Unkey Rate Limit API](https://apis.io/apis/unkey/unkey-rate-limit-api/) — Rate limiting operations
 
 ### Published properties
